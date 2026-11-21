@@ -10,7 +10,7 @@
 ---
 
 ### 🏆 Conquistas
-- **Campeão Nacional de Robótica** (FIRA)
+- 🥇 **Campeão Nacional de Robótica** (FIRA)
 - 🥇 **Bi-campeão Estadual de Robótica** (OBR / FIRA)
 - 🥇 **Campeão Regional de Robótica** (TJR)
 - 🤖 Desenvolvedor de algoritmos de controle para robôs de competição
